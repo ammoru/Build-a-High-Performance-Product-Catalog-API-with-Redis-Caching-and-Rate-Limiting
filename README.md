@@ -575,13 +575,6 @@ For detailed API documentation with OpenAPI/Swagger specification, see `ARCHITEC
 3. Ensure tests pass before submitting
 4. Follow the existing code style
 
-## 📄 License
-
-MIT License
-
-## 📞 Support
-
-For issues or questions, please refer to the documentation or contact the maintainers.
 
 ---
 
